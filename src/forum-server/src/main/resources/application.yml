@@ -1,0 +1,26 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: forum-server
+  datasource:
+    url: jdbc:mysql://localhost:3306/forum_demo?useSSL=false&serverTimezone=Asia/Shanghai&characterEncoding=utf8&allowPublicKeyRetrieval=true
+    username: root
+    password: ${DB_PASSWORD:root}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jackson:
+    time-zone: Asia/Shanghai
+
+logging:
+  level:
+    root: INFO
+    com.example.forum: INFO
+
+forum:
+  chain:
+    rpc-url: ${FORUM_RPC_URL:http://127.0.0.1:8545}
+    contract-address: ${FORUM_CONTRACT_ADDRESS:0x5FbDB2315678afecb367f032d93F642f64180aa3}
+    admin-private-key: ${FORUM_ADMIN_PRIVATE_KEY:0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80}
+    chain-id: 31337
+    faucet-eth: 1

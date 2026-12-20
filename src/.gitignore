@@ -1,0 +1,14 @@
+target/
+.idea/
+*.iml
+node_modules/
+dist/
+.env
+.env.local
+logs/
+*.log
+chain/node_modules/
+chain/artifacts/
+chain/cache/
+chain/typechain-types/
+forum-web/src/chain/Forum.abi.json.bak
